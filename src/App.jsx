@@ -6,6 +6,7 @@ import HomePage from './pages/HomePage'
 import StateEventsPage from './pages/StateEventsPage'
 import RefsPage from './pages/RefsPage'
 import HooksPage from './pages/HooksPage'
+import KeyExamples from './components/KeyExamples'
 import './App.css'
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
           <Route path="/state-events" element={<StateEventsPage />} />
           <Route path="/refs" element={<RefsPage />} />
           <Route path="/hooks" element={<HooksPage />} />
+          <Route path="/keys" element={<KeyExamples />} />
         </Routes>
       </main>
       <Footer />

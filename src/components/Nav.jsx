@@ -8,6 +8,7 @@ function Nav(){
                 <li><Link to="/state-events">State &amp; Events</Link></li>
                 <li><Link to="/refs">Refs</Link></li>
                 <li><Link to="/hooks">Hooks</Link></li>
+                <li><Link to="/keys">Keys</Link></li>
             </ul>
         </nav>
     )
