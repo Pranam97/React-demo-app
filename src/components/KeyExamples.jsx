@@ -42,13 +42,13 @@ export default function KeyExamples() {
   }
 
   return (
-    <section>
+    <section className="demo-page keys-page">
       <h1>React key examples</h1>
       <p>
         Enter a note beside Brownie in both lists, then remove the first dessert.
         Compare which dessert keeps your note.
       </p>
-      <div>
+      <div className="button-row">
         <button
           onClick={() => setDesserts((current) => current.slice(1))}
           disabled={desserts.length === 0}
@@ -62,8 +62,8 @@ export default function KeyExamples() {
         <button onClick={resetExamples}>Reset examples</button>
       </div>
 
-      <div key={resetVersion}>
-        <section aria-labelledby="stable-key-title">
+      <div className="demo-grid" key={resetVersion}>
+        <section className="demo-card" aria-labelledby="stable-key-title">
           <h2 id="stable-key-title">1. Stable ID keys</h2>
           <p><code>key={'{dessert.id}'}</code> keeps the note with its dessert.</p>
           <ul>
@@ -73,7 +73,7 @@ export default function KeyExamples() {
           </ul>
         </section>
 
-        <section aria-labelledby="index-key-title">
+        <section className="demo-card" aria-labelledby="index-key-title">
           <h2 id="index-key-title">2. Index keys in a changing list</h2>
           <p><code>key={'{index}'}</code> keeps row state at its position.</p>
           <ul>

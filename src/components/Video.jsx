@@ -4,7 +4,7 @@ import ReactPlayer from "react-player";
 // if you just need to keep a reference for your code, consider useRef.
 const Video = () => {
   return (
-    <div>
+    <div className="video-frame">
       <MyVideo />
     </div>
   );
@@ -15,6 +15,8 @@ const MyVideo = () => {
     <ReactPlayer
       src="https://www.youtube.com/watch?v=T8TZQ6k4SLE"
       controls
+      width="100%"
+      height="100%"
     />
   );
 };

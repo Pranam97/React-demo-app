@@ -5,12 +5,12 @@ import StatusBar from '../components/StatusBar'
 
 function HooksPage() {
   return (
-    <>
-      <StatusBar />
-      <ReducerCounter />
-      <ReducerCalculator />
-      <ContextTheme />
-    </>
+    <div className="demo-page">
+      <div className="demo-card"><StatusBar /></div>
+      <div className="demo-card"><ReducerCounter /></div>
+      <div className="demo-card"><ReducerCalculator /></div>
+      <div className="demo-card"><ContextTheme /></div>
+    </div>
   )
 }
 
